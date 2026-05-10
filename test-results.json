@@ -1,0 +1,61 @@
+{
+  "tests": [
+    {
+      "name": "BB-ADM-VIS-01 - Tham kham - tab mac dinh",
+      "status": "pass",
+      "duration": 96,
+      "timestamp": "2026-05-10T16:13:36.205Z",
+      "screenshot": "screenshots/PASS_BB-ADM-VIS-01_-_Tham_kham_-_tab_mac_dinh_2026-05-10T16-13-36-124Z.png",
+      "error": null
+    },
+    {
+      "name": "BB-ADM-VIS-02 - Tham kham - chuyen tab",
+      "status": "pass",
+      "duration": 498,
+      "timestamp": "2026-05-10T16:13:39.317Z",
+      "screenshot": "screenshots/PASS_BB-ADM-VIS-02_-_Tham_kham_-_chuyen_tab_2026-05-10T16-13-39-234Z.png",
+      "error": null
+    },
+    {
+      "name": "BB-ADM-VIS-03 - Tham kham - them benh nhan moi",
+      "status": "pass",
+      "duration": 20819,
+      "timestamp": "2026-05-10T16:14:02.822Z",
+      "screenshot": "screenshots/PASS_BB-ADM-VIS-03_-_Tham_kham_-_them_benh_nhan_moi_2026-05-10T16-14-02-728Z.png",
+      "error": null
+    },
+    {
+      "name": "BB-ADM-VIS-04 - Tham kham - validate them benh nhan",
+      "status": "pass",
+      "duration": 767,
+      "timestamp": "2026-05-10T16:14:06.437Z",
+      "screenshot": "screenshots/PASS_BB-ADM-VIS-04_-_Tham_kham_-_validate_them_benh_nhan_2026-05-10T16-14-06-253Z.png",
+      "error": null
+    },
+    {
+      "name": "BB-ADM-VIS-05 - Tham kham - mo modal tao luot kham",
+      "status": "pass",
+      "duration": 344,
+      "timestamp": "2026-05-10T16:14:10.086Z",
+      "screenshot": "screenshots/PASS_BB-ADM-VIS-05_-_Tham_kham_-_mo_modal_tao_luot_kham_2026-05-10T16-14-09-897Z.png",
+      "error": null
+    },
+    {
+      "name": "BB-ADM-VIS-06 - Tham kham - tim kiem benh nhan",
+      "status": "pass",
+      "duration": 14989,
+      "timestamp": "2026-05-10T16:14:30.767Z",
+      "screenshot": "screenshots/PASS_BB-ADM-VIS-06_-_Tham_kham_-_tim_kiem_benh_nhan_2026-05-10T16-14-30-707Z.png",
+      "error": null
+    },
+    {
+      "name": "BB-ADM-VIS-07 - Tham kham - tim kiem khong co ket qua",
+      "status": "pass",
+      "duration": 1613,
+      "timestamp": "2026-05-10T16:14:35.534Z",
+      "screenshot": "screenshots/PASS_BB-ADM-VIS-07_-_Tham_kham_-_tim_kiem_khong_co_ket_qua_2026-05-10T16-14-35-452Z.png",
+      "error": null
+    }
+  ],
+  "startTime": "2026-05-10T16:13:33.459Z"
+}

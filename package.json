@@ -1,0 +1,21 @@
+{
+  "name": "healthcare-selenium-tests",
+  "version": "2.0.0",
+  "description": "Selenium functional test automation for Healthcare System — với HTML report có ảnh",
+  "type": "commonjs",
+  "scripts": {
+    "test": "mocha --recursive \"tests/**/*.test.js\" --timeout 60000 --exit && npm run report",
+    "test:admin": "mocha \"tests/admin/*.test.js\"   --timeout 60000 --exit && npm run report",
+    "report": "node config/generate-report.js",
+    "cleanup": "node -e \"require('./helpers/dbCleanup').cleanupAllTestUsers().then(n => { console.log('Done, deleted:', n); return require('./helpers/dbCleanup').close(); })\""
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "pg": "^8.11.3",
+    "selenium-webdriver": "^4.18.1"
+  },
+  "devDependencies": {
+    "chai": "^4.4.1",
+    "mocha": "^10.4.0"
+  }
+}
